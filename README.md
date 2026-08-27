@@ -1,2 +1,3 @@
 # Just-Practice
-This is my just trial repostiory;
+This is my just trial repostiory,
+Author-Shobhit
